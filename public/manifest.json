@@ -1,0 +1,26 @@
+{
+  "name": "مدينة الأبطال الخارقين 3D HD",
+  "short_name": "أبطال 3D",
+  "description": "لعبة عالم مفتوح ثلاثية الأبعاد HD بالأبطال الخارقين، السيارات الحقيقية، الديناصورات، الأسلحة الموجّهة والمهمات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
